@@ -14,3 +14,12 @@ INSERT INTO PEDIDO (item, valor, id cliente) VALUES (''36000.00, 1);
 INSERT INTO PEDIDO (item, valor, id cliente) VALUES (360.15, 2);
 INSERT INTO PEDIDO (item, valor, id cliente) VALUES (38.00, 3);
 INSERT INTO PEDIDO (item, valor, id cliente) VALUES (0.05, 4);
+
+SELECT 
+    c.nome as pessoa,
+    p.item,
+    p.valor as preco
+FROM 
+    cliente c
+INNER JOIN
+    pedido p ON c.id = p.id_cliente;
